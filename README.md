@@ -27,3 +27,10 @@ Drivers fall asleep, get distracted, or react too late. One second of sleep can 
 Python · AI/Computer Vision · Sensors · Embedded/ESP32 · Automotive safety
 
 > Stop the accident before the car hits.
+
+## Demo notes — after TruthAlert
+
+- **Order:** show the TruthAlert demo first; CarGuardAI is the next demo after TruthAlert.
+- **Phone-camera demo:** use a phone camera facing the driver to demonstrate fatigue detection — for example eyes closing, repeated blinking, yawning, or head dropping — and trigger a clear **fatigue alert** (sound/on-screen warning telling the driver to stop and rest).
+- **No auto-brake demo:** automatic braking is part of the longer-term vision/roadmap only. It is **not** demonstrated, connected, or claimed in the phone-camera demo, and the demo must not be presented as controlling the car.
+- **Safe demo setup:** run it parked or with a passenger operating the phone; never have the driver hold or interact with the phone while driving. The alert supports the driver — it does not replace stopping to rest.
